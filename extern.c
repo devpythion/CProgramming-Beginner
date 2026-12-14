@@ -1,4 +1,5 @@
 #include<stdio.h>
+/* extern act as a variable or function that is usally defined in somewhere*/
 extern int age;
 
 int main(){
